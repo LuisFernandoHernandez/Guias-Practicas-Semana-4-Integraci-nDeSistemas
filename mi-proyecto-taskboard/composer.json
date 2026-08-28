@@ -1,0 +1,11 @@
+{
+    "name": "uped/mi-taskboard",
+    "description": "Proyecto TaskBoard - Integracion de Sistemas UPED",
+    "type": "project",
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}
